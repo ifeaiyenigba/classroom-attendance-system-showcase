@@ -30,4 +30,15 @@ This showcase contains feature descriptions only. No real student data, credenti
 
 ## Screenshots
 
-Screenshots will be added here once sanitized demo captures are available.
+
+### Dashboard
+
+![Dashboard](dashboard.png)
+
+### Register
+
+![Register](register.png)
+
+### Device
+
+![Device](device.png)
